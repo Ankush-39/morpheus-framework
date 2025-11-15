@@ -1,0 +1,18 @@
+{
+  "BFS": {
+    "success": false,
+    "error": "Command './run-sniper -- ~/gapbs/bfs -g 12 -n 2' timed out after 60 seconds"
+  },
+  "PageRank": {
+    "success": false,
+    "error": "Command './run-sniper -- ~/gapbs/pr -g 12 -n 2' timed out after 60 seconds"
+  },
+  "Betweenness": {
+    "success": false,
+    "error": "Command './run-sniper -- ~/gapbs/bc -g 12 -n 2' timed out after 60 seconds"
+  },
+  "SSSP": {
+    "success": false,
+    "error": "Command './run-sniper -- ~/gapbs/sssp -g 12 -n 2' timed out after 60 seconds"
+  }
+}

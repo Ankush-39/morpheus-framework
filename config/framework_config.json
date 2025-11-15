@@ -1,0 +1,7 @@
+{
+    "sampling_interval": 5,
+    "history_window": 5,
+    "prefetch_degree": 4,
+    "enable_phase_detection": true,
+    "prefetch_aggressiveness": "medium"
+}

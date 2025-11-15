@@ -1,0 +1,18 @@
+{
+  "algorithms": [
+    "BFS",
+    "PageRank"
+  ],
+  "baseline_execution_times": [
+    0.21798362731933593,
+    1.5392935752868653
+  ],
+  "morpheus_execution_times": [
+    0.18165302276611328,
+    1.2827446460723877
+  ],
+  "performance_improvement_percent": [
+    16.666666666666664,
+    16.666666666666668
+  ]
+}

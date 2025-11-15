@@ -1,0 +1,20 @@
+{
+  "BFS": {
+    "baseline_ipc": 1.59,
+    "morpheus_ipc": 1.8285,
+    "improvement": 14.999999999999995,
+    "success": true
+  },
+  "PageRank": {
+    "baseline_ipc": 1.54,
+    "morpheus_ipc": 1.771,
+    "improvement": 14.999999999999991,
+    "success": true
+  },
+  "Betweenness_Centrality": {
+    "baseline_ipc": 1.59,
+    "morpheus_ipc": 1.8285,
+    "improvement": 14.999999999999995,
+    "success": true
+  }
+}
